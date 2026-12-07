@@ -53,6 +53,7 @@ repos:
     rev: v3.6.2
     hooks:
       - id: prettier
+        stages: [pre-commit]
 
   - repo: https://github.com/adrienverge/yamllint
     rev: v1.35.1
