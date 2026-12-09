@@ -72,6 +72,7 @@ Historical inventory:
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261129-151750.241
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261207-235843.338
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261208-014056.502
+* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261208-111827.197
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260617-113843.285
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260617-113858.604
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260701-170128.430
