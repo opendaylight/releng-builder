@@ -253,7 +253,7 @@ jobs:
 
       - name: Build Packer Image
         id: build
-        uses: lfreleng-actions/packer-build-action@5cb39ec9838d589c349f535dac362c458aeeb76f # v0.1.10
+        uses: lfreleng-actions/packer-build-action@3d43975aed04d09cccc9a8bf79046b313f315ca6 # v0.2.0
         env:
           PACKER_GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -307,7 +307,7 @@ jobs:
 
       - name: Post comment
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/gerrit-review-action@31093af31cec3755c34d8563ee54e2b7eb3a4eac # v1.3.1
+        uses: lfreleng-actions/gerrit-review-action@878dd5375e7409b59acabbb629acf76e4dd4dcb6 # v1.4.0
         with:
           host: ${{ vars.GERRIT_SERVER }}
           username: ${{ vars.GERRIT_SSH_USER }}
