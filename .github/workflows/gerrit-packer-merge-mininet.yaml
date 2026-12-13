@@ -250,7 +250,7 @@ jobs:
 
       - name: Build Packer Image
         id: build
-        uses: lfreleng-actions/packer-build-action@3d43975aed04d09cccc9a8bf79046b313f315ca6 # v0.2.0
+        uses: lfreleng-actions/packer-build-action@80abf9b6c955cfc997415ba53f8b6892a2f930ed # v0.2.1
         env:
           PACKER_GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
