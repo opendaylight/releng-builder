@@ -213,9 +213,7 @@
 - job-template:
     name: "{project-name}-maven-mri-stage-{stream}"
     id: gerrit-maven-mri-stage
-    <<: *releng_maven_mri_common
-    # yamllint disable-line rule:key-duplicates
-    <<: *releng_maven_mri_stage
+    <<: [*releng_maven_mri_stage, *releng_maven_mri_common]
 
     scm:
       - lf-infra-gerrit-scm:
