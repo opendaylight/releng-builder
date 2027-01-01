@@ -21,26 +21,13 @@ Historical inventory:
 * ZZCI - OPNFV - apex - compute - 0
 * ZZCI - OPNFV - apex - compute - 1
 * ZZCI - OPNFV - apex - controller - 0
-* ZZCI - Ubuntu 20.04 - builder - x86_64 - 20260701-160017.910
 * ZZCI - Ubuntu 20.04 - builder - x86_64 - 20260715-122022.792
 * ZZCI - Ubuntu 20.04 - builder - x86_64 - 20260730-074353.456
 * ZZCI - Ubuntu 20.04 - builder - x86_64 - 20260801-160146.975
 * ZZCI - Ubuntu 20.04 - builder - x86_64 - 20260804-002042.610
-* ZZCI - Ubuntu 20.04 - docker - x86_64 - 20260617-113849.035
-* ZZCI - Ubuntu 20.04 - docker - x86_64 - 20260701-160446.741
 * ZZCI - Ubuntu 20.04 - docker - x86_64 - 20260715-122038.658
 * ZZCI - Ubuntu 20.04 - docker - x86_64 - 20260730-124138.114
 * ZZCI - Ubuntu 20.04 - docker - x86_64 - 20260801-010748.470
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260606-125100.778
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260606-125239.586
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260609-014359.318
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260610-001250.246
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260612-183307.150
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260624-204800.828
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260629-200121.975
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260629-204324.166
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260701-010102.703
-* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260701-133838.371
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260706-003531.179
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260713-122912.952
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20260715-122022.931
@@ -74,9 +61,7 @@ Historical inventory:
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261208-014056.502
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261208-111827.197
 * ZZCI - Ubuntu 22.04 - builder - x86_64 - 20261214-131205.431
-* ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260617-113843.285
-* ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260617-113858.604
-* ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260701-170128.430
+* ZZCI - Ubuntu 22.04 - builder - x86_64 - 20270101-041912.230
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260715-121936.720
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260730-124156.863
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20260801-014139.633
@@ -88,12 +73,14 @@ Historical inventory:
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20261101-042114.285
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20261101-170115.105
 * ZZCI - Ubuntu 22.04 - docker - x86_64 - 20261201-042815.808
+* ZZCI - Ubuntu 22.04 - docker - x86_64 - 20270101-042120.922
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20260730-124159.338
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20260801-010434.012
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20260811-083858.899
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20261015-133749.749
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20261101-043450.988
 * ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20261201-044245.152
+* ZZCI - Ubuntu 22.04 - mininet-ovs-217 - x86_64 - 20270101-043448.185
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20260730-074620.666
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20260807-085718.212
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20260811-083836.261
@@ -103,7 +90,7 @@ Historical inventory:
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20261014-144857.859
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20261101-042250.435
 * ZZCI - Ubuntu 22.04 - robot - x86_64 - 20261201-043107.632
-* ZZCI - Ubuntu 24.04 - builder - x86_64 - 20260701-000123.299
+* ZZCI - Ubuntu 22.04 - robot - x86_64 - 20270101-042319.910
 * ZZCI - Ubuntu 24.04 - builder - x86_64 - 20260715-122054.769
 * ZZCI - Ubuntu 24.04 - builder - x86_64 - 20260730-074558.958
 * ZZCI - Ubuntu 24.04 - builder - x86_64 - 20260801-000126.112
@@ -116,6 +103,7 @@ Historical inventory:
 * ZZCI - Ubuntu 24.04 - mininet-ovs-217 - x86_64 - 20261015-133818.032
 * ZZCI - Ubuntu 24.04 - mininet-ovs-217 - x86_64 - 20261101-051145.868
 * ZZCI - Ubuntu 24.04 - mininet-ovs-217 - x86_64 - 20261201-051911.226
+* ZZCI - Ubuntu 24.04 - mininet-ovs-217 - x86_64 - 20270101-051153.517
 * ZZCI - Ubuntu 24.04 - robot - x86_64 - 20260730-074605.995
 * ZZCI - Ubuntu 24.04 - robot - x86_64 - 20260801-015903.674
 * ZZCI - Ubuntu 24.04 - robot - x86_64 - 20260811-083844.010
@@ -128,6 +116,7 @@ Historical inventory:
 * ZZCI - Ubuntu 25.04 - builder - x86_64 - 20261012-231647.342
 * ZZCI - Ubuntu 25.04 - builder - x86_64 - 20261101-052935.060
 * ZZCI - Ubuntu 25.04 - builder - x86_64 - 20261201-053356.540
+* ZZCI - Ubuntu 25.04 - builder - x86_64 - 20270101-052918.152
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20260730-074544.250
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20260801-021912.436
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20260811-083845.548
@@ -135,3 +124,4 @@ Historical inventory:
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20261015-133748.940
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20261101-045714.175
 * ZZCI - Ubuntu 25.04 - docker - x86_64 - 20261201-050551.601
+* ZZCI - Ubuntu 25.04 - docker - x86_64 - 20270101-045815.788
